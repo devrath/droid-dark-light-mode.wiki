@@ -2,7 +2,7 @@
 If we want to support `dark theme` on `android-10 & above`, `pre android` devices we need to use via `day-night theme`
 
 ## We have two options 
-* *`DayNight Theme`*
+* [*`DayNight Theme`*](https://github.com/devrath/android-congenial-fortnight-darktheme/wiki/How-to-use--day-night-Theme-%3F#daynight-theme)
 * *`MaterialComponents.DayNight`*
 
 ### **`DayNight Theme`**
