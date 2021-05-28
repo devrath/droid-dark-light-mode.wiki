@@ -2,7 +2,7 @@
 * **`Force Dark`**
 * **`Using day-night Themes`**
 
-### `Using day-night Themes`
+### `Using day-night Theme`
 * It gives more control and helps to support dark mode in pre android 10 devices
 * But its bit time consuming to set up 
 
