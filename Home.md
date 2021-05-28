@@ -2,6 +2,7 @@
 
 | Wiki |
 | -- |
+| [Demo](https://github.com/devrath/android-congenial-fortnight-darktheme/wiki/Demo) |
 | [````What is Dark Theme````](https://github.com/devrath/android-congenial-fortnight-darktheme/wiki/What-is-Dark-Theme) |
 | [````Types of Dark Mode````](https://github.com/devrath/android-congenial-fortnight-darktheme/wiki/Types-of-Dark-Mode) |
 | [````How to use Force Dark ?````](https://github.com/devrath/android-congenial-fortnight-darktheme/wiki/How-to-use-Force-Dark-%3F) |
