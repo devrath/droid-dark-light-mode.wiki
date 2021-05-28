@@ -3,7 +3,7 @@ If we want to support `dark theme` on `android-10 & above`, `pre android` device
 
 ## We have two options 
 * [*`DayNight Theme`*](https://github.com/devrath/android-congenial-fortnight-darktheme/wiki/How-to-use--day-night-Theme-%3F#daynight-theme)
-* [*`MaterialComponents DayNight Theme`*](https://github.com/devrath/android-congenial-fortnight-darktheme/wiki/How-to-use--day-night-Theme-%3F#materialcomponentsdaynight)
+* [*`MaterialComponents DayNight Theme`*](https://github.com/devrath/android-congenial-fortnight-darktheme/wiki/How-to-use--day-night-Theme-%3F#materialcomponents-daynight-theme)
 
 ### **`DayNight Theme`**
 * The `androidX` `AppCompact` library has a `DayNight theme` called `Theme.AppCompat.DayNight`
@@ -45,4 +45,3 @@ implementation 'com.google.android.material:material:1.4.0-beta01'
   <item name="android:forceDarkAllowed">true</item>
 </style>
 ```
-
