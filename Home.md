@@ -1,7 +1,4 @@
-## Welcome to the `android-congenial-fortnight-darktheme` wiki!
-<p align="center">
-  <img width=200 height=200 src="https://github.com/devrath/android-congenial-fortnight-darktheme/blob/main/assets/video.gif">
-</p>
+## Welcome to the `android-congenial-fortnight-dark theme` wiki!
 
 | Wiki |
 | -- |
